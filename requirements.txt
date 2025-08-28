@@ -1,0 +1,7 @@
+Django>=3.2,<5
+djangorestframework
+python-dotenv
+stripe
+django-cors-headers
+dj-database-url
+gunicorn
